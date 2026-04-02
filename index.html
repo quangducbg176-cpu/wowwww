@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Blox Fruits Script Hub</title>
+<style>
+body {
+  background: #0f172a;
+  color: #e2e8f0;
+  font-family: Arial;
+  text-align: center;
+}
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+.card {
+  background: #1e293b;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #0ea5e9;
+}
+button {
+  background: #0ea5e9;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background: #0284c7;
+}
+pre {
+  background: black;
+  padding: 10px;
+  overflow-x: auto;
+  text-align: left;
+  border-radius: 5px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<h1>🔥 Blox Fruits Script Hub 🔥</h1>
+
+<div class="card">
+<h3>Mystic Hub</h3>
+<pre id="script1">
+repeat wait() until game:IsLoaded() and game.Players.LocalPlayer 
+getgenv().team = "Marines"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-NightMystic/Bloxfruits/refs/heads/main/Script.lua"))()
+</pre>
+<button onclick="copy('script1')">Copy Script</button>
+</div>
+
+<div class="card">
+<h3>RedZ Hub</h3>
+<pre id="script2">
+local Settings = {
+  JoinTeam = "Pirates";
+  Translator = true;
+}
+loadstring(game:HttpGet("https://raw.githubusercontent.com/newredzv3/Scripts/refs/heads/main/main.luau"))(Settings)
+</pre>
+<button onclick="copy('script2')">Copy Script</button>
+</div>
+
+<div class="card">
+<h3>Hop Server Ít Người</h3>
+<pre id="script3">
+loadstring(game:HttpGet("https://raw.githubusercontent.com/traurobloxdeptrai/traukhoaito/refs/heads/main/hoplow.lua"))()
+</pre>
+<button onclick="copy('script3')">Copy Script</button>
+</div>
+
+</div>
+
+<script>
+function copy(id) {
+  let text = document.getElementById(id).innerText;
+  navigator.clipboard.writeText(text);
+  alert("Đã copy script!");
+}
+</script>
+
+</body>
+</html>
